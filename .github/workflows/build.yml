@@ -1,11 +1,4 @@
-      - name: Build the mod
-        uses: geode-sdk/build-geode-mod@main
-        with:
-          sdk: v6.0.0
-          bindings: geode-sdk/bindings
-          bindings-ref: main
-          combine: true
-          target: ${{ matrix.config.target }}
+name: Build Geode Mod
 
 on:
   workflow_dispatch:
@@ -33,6 +26,7 @@ jobs:
       - name: Build the mod
         uses: geode-sdk/build-geode-mod@main
         with:
+          sdk: v6.0.0
           bindings: geode-sdk/bindings
           bindings-ref: main
           combine: true
