@@ -1,0 +1,40 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091"
+	},
+	"id": "yazecko.alternate-spam",
+	"name": "Alternate Spam",
+	"version": "v1.1.0",
+	"developer": "yazecko",
+	"description": "Автоспам кликами: чередование P1/P2 или спам одним игроком, режим «пока зажато».",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Включить",
+			"default": false
+		},
+		"mode": {
+			"type": "string",
+			"name": "Режим",
+			"description": "Alternate: P1 и P2 по очереди. P1 only / P2 only: спам одним игроком.",
+			"default": "Alternate",
+			"one-of": ["Alternate", "P1 only", "P2 only"]
+		},
+		"hold-only": {
+			"type": "bool",
+			"name": "Только пока зажата кнопка",
+			"description": "Спам идёт, пока ты держишь палец на экране. Отпустил, и он останавливается.",
+			"default": true
+		},
+		"cps": {
+			"type": "float",
+			"name": "Кликов в секунду",
+			"default": 15.0,
+			"min": 1.0,
+			"max": 60.0,
+			"control": { "slider": true }
+		}
+	}
+}
